@@ -1,0 +1,27 @@
+{
+    "name": "kintai/bundle-timeoff",
+    "description": "Bundle officiel Kintai : demandes de congés (période, motif, solde annuel facultatif) et absences dans le planning.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.3"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^12.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Kintai\\Bundles\\Timeoff\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Kintai\\Bundles\\Timeoff\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

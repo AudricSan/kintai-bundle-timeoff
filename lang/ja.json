@@ -1,0 +1,21 @@
+{
+    "permissions.category.timeoff": "休暇",
+    "timeoff.type": "休暇",
+    "timeoff.absence": "休暇",
+    "timeoff.field_start": "初日",
+    "timeoff.field_end": "最終日",
+    "timeoff.field_reason": "理由",
+    "timeoff.days": ":count日",
+    "timeoff.summary": ":debut → :fin（:jours）",
+    "timeoff.error_date": "この日付は存在しません。",
+    "timeoff.error_end_before_start": "最終日を初日より前にすることはできません。",
+    "timeoff.error_too_long": "1件の申請は :max 日を超えられません。",
+    "timeoff.error_overlap": "この期間に :debut から :fin までの休暇申請がすでにあります。",
+    "timeoff.error_balance": ":annee 年の残日数が不足しています。残り :reste 日、申請は :jours 日です。",
+    "timeoff.settings_nav": "休暇の設定",
+    "timeoff.settings_title": "休暇の設定",
+    "timeoff.settings_hint": "任意の年間上限で休暇日数を制限できます（暦日、承認待ちと承認済みの申請）。",
+    "timeoff.settings_days_per_year": "従業員1人あたりの年間休暇日数（空欄：上限なし）",
+    "timeoff.settings_saved": "設定を保存しました。",
+    "timeoff.save": "保存"
+}

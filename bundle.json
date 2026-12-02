@@ -1,0 +1,14 @@
+{
+    "slug": "timeoff",
+    "nom": "Congés",
+    "version": "1.0.0",
+    "noyau_min": "0.4.0",
+    "auteur": "Kintai",
+    "confiance": "officiel",
+    "classe": "Kintai\\Bundles\\Timeoff\\TimeoffBundle",
+    "autoload": {
+        "Kintai\\Bundles\\Timeoff\\": "src/"
+    },
+    "contrat": 1,
+    "contrat_revision": 1
+}

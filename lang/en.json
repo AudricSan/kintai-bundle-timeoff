@@ -1,0 +1,21 @@
+{
+    "permissions.category.timeoff": "Time off",
+    "timeoff.type": "Time off",
+    "timeoff.absence": "Time off",
+    "timeoff.field_start": "First day",
+    "timeoff.field_end": "Last day",
+    "timeoff.field_reason": "Reason",
+    "timeoff.days": ":count day|:count days",
+    "timeoff.summary": ":debut → :fin (:jours)",
+    "timeoff.error_date": "This date does not exist.",
+    "timeoff.error_end_before_start": "The last day cannot be before the first day.",
+    "timeoff.error_too_long": "A request cannot exceed :max days.",
+    "timeoff.error_overlap": "You already have a time-off request from :debut to :fin overlapping this period.",
+    "timeoff.error_balance": "Not enough balance for :annee: :reste day(s) left, you are asking for :jours.",
+    "timeoff.settings_nav": "Time-off settings",
+    "timeoff.settings_title": "Time-off settings",
+    "timeoff.settings_hint": "An optional yearly quota limits time off (calendar days, pending and approved requests).",
+    "timeoff.settings_days_per_year": "Days off per year and per employee (empty: no balance)",
+    "timeoff.settings_saved": "Settings saved.",
+    "timeoff.save": "Save"
+}

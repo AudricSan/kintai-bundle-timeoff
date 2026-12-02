@@ -1,0 +1,21 @@
+{
+    "permissions.category.timeoff": "Congés",
+    "timeoff.type": "Congé",
+    "timeoff.absence": "Congé",
+    "timeoff.field_start": "Premier jour",
+    "timeoff.field_end": "Dernier jour",
+    "timeoff.field_reason": "Motif",
+    "timeoff.days": ":count jour|:count jours",
+    "timeoff.summary": ":debut → :fin (:jours)",
+    "timeoff.error_date": "Cette date n'existe pas.",
+    "timeoff.error_end_before_start": "Le dernier jour ne peut pas précéder le premier.",
+    "timeoff.error_too_long": "Une demande ne peut pas dépasser :max jours.",
+    "timeoff.error_overlap": "Vous avez déjà une demande de congé du :debut au :fin sur cette période.",
+    "timeoff.error_balance": "Solde insuffisant pour :annee : il reste :reste jour(s), vous en demandez :jours.",
+    "timeoff.settings_nav": "Réglages des congés",
+    "timeoff.settings_title": "Réglages des congés",
+    "timeoff.settings_hint": "Un quota annuel facultatif limite les jours de congé (jours calendaires, demandes en attente et approuvées).",
+    "timeoff.settings_days_per_year": "Jours de congé par an et par employé (vide : pas de solde)",
+    "timeoff.settings_saved": "Réglages enregistrés.",
+    "timeoff.save": "Enregistrer"
+}
