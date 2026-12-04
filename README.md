@@ -27,3 +27,11 @@ Poser le dossier dans celui des bundles de l'application (`storage/bundles/timeo
 
 L'intégration complète (demande, notification, approbation, absence dans la grille, isolation entre organisations) est
 testée dans l'application : `tests/Feature/Demandes/ParcoursCongesTest.php`.
+
+## Analyse statique
+
+PHPStan niveau 6, sans baseline (`phpstan.neon`), lancé avec le binaire de l'application hôte, depuis la racine du bundle :
+
+```
+KINTAI_APP_PATH=D:/audri/Xamp/htdocs/kintai-app ../kintai-app/vendor/bin/phpstan analyse -c phpstan.neon --no-progress --memory-limit=1G
+```

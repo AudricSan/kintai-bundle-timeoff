@@ -7,6 +7,7 @@ namespace Kintai\Bundles\Timeoff\Tests;
 use Illuminate\Container\Container;
 use Illuminate\Database\Capsule\Manager as Capsule;
 use Illuminate\Filesystem\Filesystem;
+use Illuminate\Foundation\Application;
 use Illuminate\Support\Facades\Facade;
 use Illuminate\Translation\FileLoader;
 use Illuminate\Translation\Translator;
@@ -24,7 +25,7 @@ abstract class TestCase extends BaseTestCase
     {
         parent::setUp();
 
-        $conteneur = new Container;
+        $conteneur = new Application;
         Container::setInstance($conteneur);
 
         $chargeur = new FileLoader(new Filesystem, dirname(__DIR__).'/lang');
