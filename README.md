@@ -11,7 +11,7 @@ Bundle officiel **congés** de Kintai (slug `timeoff`). Il valide le moteur de p
 - **Permissions** : `timeoff.request` (déposer), `timeoff.approve` (traiter, par magasin), `timeoff.configure` (quota).
   À l'activation seul le rôle propriétaire les reçoit : les autres rôles se règlent dans l'écran des rôles.
 
-Contrat : `contrat` 1, `contrat_revision` 1 (types de demande et fournisseurs d'absences), noyau 0.4.0 au minimum.
+Contrat : `contrat` 1, `contrat_revision` 1 (types de demande et fournisseurs d'absences), noyau 0.0.1 au minimum.
 Le bundle ne dépend que de `Kintai\Contract` (et de la bibliothèque Illuminate de l'application) : il n'importe rien de `App\`.
 
 ## Installation
