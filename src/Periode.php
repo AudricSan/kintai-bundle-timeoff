@@ -24,7 +24,11 @@ final class Periode
         return $au < $du ? 0 : self::jours($du, $au);
     }
 
-    /** Années touchées par la période (une période à cheval sur deux années compte pour les deux). */
+    /**
+     * Années touchées par la période (une période à cheval sur deux années compte pour les deux).
+     *
+     * @return list<int>
+     */
     public static function annees(string $debut, string $fin): array
     {
         return range((int) substr($debut, 0, 4), (int) substr($fin, 0, 4));
